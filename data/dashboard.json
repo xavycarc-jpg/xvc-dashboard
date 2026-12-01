@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T06:14:48+00:00",
- "generated_at_bali": "Mon 30 Nov 2026, 14:14 (Bali)",
+ "generated_at": "2026-12-01T14:20:06+00:00",
+ "generated_at_bali": "Tue 01 Dec 2026, 22:20 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,9 +8,9 @@
  "channel": {
   "subscribers": 159,
   "last28": {
-   "start": "2026-11-02",
-   "end": "2026-11-29",
-   "views": 5523,
+   "start": "2026-11-03",
+   "end": "2026-11-30",
+   "views": 5550,
    "watch_hours": 19.4,
    "avg_view_duration_s": 22,
    "subs_gained": 5,
@@ -28,7 +28,7 @@
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 49,
+   "views": 61,
    "likes": 0,
    "comments": 0
   },
@@ -52,7 +52,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 58,
+   "views": 59,
    "likes": 3,
    "comments": 0
   },
@@ -60,7 +60,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 58,
+   "views": 59,
    "likes": 3,
    "comments": 0
   },
@@ -68,7 +68,7 @@
    "id": "Z2J94yH89SY",
    "title": "Why Feeling Safe Is Ruining Your Life",
    "published": "2026-10-12",
-   "views": 46,
+   "views": 47,
    "likes": 4,
    "comments": 2
   },
@@ -76,7 +76,7 @@
    "id": "Z2J94yH89SY",
    "title": "Why Feeling Safe Is Ruining Your Life",
    "published": "2026-10-12",
-   "views": 46,
+   "views": 47,
    "likes": 4,
    "comments": 2
   },
@@ -84,7 +84,7 @@
    "id": "IOFPXGzZ53M",
    "title": "Why getting what you want is a mistake",
    "published": "2026-07-07",
-   "views": 76,
+   "views": 77,
    "likes": 4,
    "comments": 2
   },
@@ -124,7 +124,7 @@
    "id": "UO7p4cAuu_U",
    "title": "35. Unemployed. Single Loser.",
    "published": "2025-11-19",
-   "views": 83,
+   "views": 84,
    "likes": 7,
    "comments": 6
   },
@@ -233,7 +233,7 @@
    "id": "EYdR0nfPnGs",
    "title": "I Didn't Always Know Where My Life Was Going",
    "published": "2026-09-12",
-   "views": 903,
+   "views": 905,
    "likes": 6
   },
   {
@@ -415,7 +415,7 @@
    "id": "OXhSGuMb6yw",
    "title": "Depression Can Look Like Pretending You’re Fine",
    "published": "2026-08-22",
-   "views": 668,
+   "views": 670,
    "likes": 9
   },
   {
@@ -540,12 +540,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-11-30",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-01T02:31:10+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -563,7 +561,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 20,
+      "idle_days": 21,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -579,9 +577,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 20,
+      "idle_days": 21,
       "stuck": true,
-      "stuck_reason": "no update in 20 days",
+      "stuck_reason": "no update in 21 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -595,9 +593,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 20,
+      "idle_days": 21,
       "stuck": true,
-      "stuck_reason": "no update in 20 days",
+      "stuck_reason": "no update in 21 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -617,7 +615,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 20,
+      "idle_days": 21,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -639,9 +637,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 20,
+      "idle_days": 21,
       "stuck": true,
-      "stuck_reason": "no update in 20 days",
+      "stuck_reason": "no update in 21 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -661,7 +659,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 8,
+      "idle_days": 9,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -677,7 +675,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 8,
+      "idle_days": 9,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -693,9 +691,9 @@
       "next_owner": "Stephan",
       "next_step": ": editing begins this week. Needs a visual map first; Stephan assists with it. 11.10. Editing updated TH. NS: Finalize headshot + SF",
       "last_update": "2026-11-10",
-      "idle_days": 20,
+      "idle_days": 21,
       "stuck": true,
-      "stuck_reason": "no update in 20 days",
+      "stuck_reason": "no update in 21 days",
       "active_this_week": true,
       "next_cut_due": null,
       "publish": "2026-11-28"
@@ -873,7 +871,7 @@
    "credits": ""
   },
   {
-   "title": "VID 15: I quit sugars or addictions for 30 days",
+   "title": "VID15: I quit sugars or addictions for 30 days",
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "Not started",
@@ -929,7 +927,7 @@
    "credits": ""
   },
   {
-   "title": "I'm Proud to Be American. Why Is That Controversial Now?",
+   "title": "VID14: I'm Proud to Be American. Why Is That Controversial Now?",
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "Not started",
@@ -957,7 +955,7 @@
    "credits": ""
   },
   {
-   "title": "Why I cheated and my fuckboy phase",
+   "title": "The Psychology of Men Who Cheat",
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "Not started",
