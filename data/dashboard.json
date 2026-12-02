@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T14:20:06+00:00",
- "generated_at_bali": "Tue 01 Dec 2026, 22:20 (Bali)",
+ "generated_at": "2026-12-02T20:07:32+00:00",
+ "generated_at_bali": "Thu 03 Dec 2026, 04:07 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,17 +8,17 @@
  "channel": {
   "subscribers": 159,
   "last28": {
-   "start": "2026-11-03",
-   "end": "2026-11-30",
-   "views": 5550,
-   "watch_hours": 19.4,
+   "start": "2026-11-04",
+   "end": "2026-12-01",
+   "views": 5592,
+   "watch_hours": 19.7,
    "avg_view_duration_s": 22,
-   "subs_gained": 5,
-   "subs_lost": 3
+   "subs_gained": 4,
+   "subs_lost": 2
   },
   "top_recent": {
    "id": "Phy-SQtEb-w",
-   "views": 1473,
+   "views": 1475,
    "watch_hours": 6.4,
    "title": "I Spent Years Building a Life I Didn't Want"
   }
@@ -28,7 +28,7 @@
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 61,
+   "views": 75,
    "likes": 0,
    "comments": 0
   },
@@ -84,8 +84,8 @@
    "id": "IOFPXGzZ53M",
    "title": "Why getting what you want is a mistake",
    "published": "2026-07-07",
-   "views": 77,
-   "likes": 4,
+   "views": 78,
+   "likes": 5,
    "comments": 2
   },
   {
@@ -219,7 +219,7 @@
    "id": "tQJPlkZngTw",
    "title": "I’m Still Figuring Life Out",
    "published": "2026-09-12",
-   "views": 531,
+   "views": 532,
    "likes": 9
   },
   {
@@ -296,7 +296,7 @@
    "id": "NplXvhqdr54",
    "title": "Money Problems Can Destroy a Man's Peace",
    "published": "2026-09-07",
-   "views": 1478,
+   "views": 1479,
    "likes": 23
   },
   {
@@ -540,12 +540,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-11-30",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-02T02:31:56+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -563,7 +561,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 21,
+      "idle_days": 23,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -579,9 +577,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 21,
+      "idle_days": 23,
       "stuck": true,
-      "stuck_reason": "no update in 21 days",
+      "stuck_reason": "no update in 23 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -595,9 +593,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 21,
+      "idle_days": 23,
       "stuck": true,
-      "stuck_reason": "no update in 21 days",
+      "stuck_reason": "no update in 23 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -617,7 +615,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 21,
+      "idle_days": 23,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -639,9 +637,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 21,
+      "idle_days": 23,
       "stuck": true,
-      "stuck_reason": "no update in 21 days",
+      "stuck_reason": "no update in 23 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -661,7 +659,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 9,
+      "idle_days": 11,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -677,7 +675,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 9,
+      "idle_days": 11,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -693,9 +691,9 @@
       "next_owner": "Stephan",
       "next_step": ": editing begins this week. Needs a visual map first; Stephan assists with it. 11.10. Editing updated TH. NS: Finalize headshot + SF",
       "last_update": "2026-11-10",
-      "idle_days": 21,
+      "idle_days": 23,
       "stuck": true,
-      "stuck_reason": "no update in 21 days",
+      "stuck_reason": "no update in 23 days",
       "active_this_week": true,
       "next_cut_due": null,
       "publish": "2026-11-28"
