@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T23:48:22+00:00",
- "generated_at_bali": "Fri 04 Dec 2026, 07:48 (Bali)",
+ "generated_at": "2026-12-04T12:58:33+00:00",
+ "generated_at_bali": "Fri 04 Dec 2026, 20:58 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,9 +8,9 @@
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-05",
-   "end": "2026-12-02",
-   "views": 5609,
+   "start": "2026-11-06",
+   "end": "2026-12-03",
+   "views": 5604,
    "watch_hours": 19.5,
    "avg_view_duration_s": 22,
    "subs_gained": 4,
@@ -28,7 +28,7 @@
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 77,
+   "views": 78,
    "likes": 0,
    "comments": 0
   },
@@ -540,12 +540,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-11-30",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-04T02:31:45+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
