@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-06T05:52:03+00:00",
- "generated_at_bali": "Sun 06 Dec 2026, 13:52 (Bali)",
+ "generated_at": "2026-12-07T06:17:45+00:00",
+ "generated_at_bali": "Mon 07 Dec 2026, 14:17 (Bali)",
  "rto": {
-  "published": 15,
+  "published": 14,
   "goal": 100
  },
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-08",
-   "end": "2026-12-05",
-   "views": 5612,
-   "watch_hours": 19.8,
-   "avg_view_duration_s": 23,
-   "subs_gained": 5,
-   "subs_lost": 2
+   "start": "2026-11-09",
+   "end": "2026-12-06",
+   "views": 7974,
+   "watch_hours": 24.7,
+   "avg_view_duration_s": 21,
+   "subs_gained": 6,
+   "subs_lost": 3
   },
   "top_recent": {
    "id": "Phy-SQtEb-w",
@@ -25,18 +25,10 @@
  },
  "long_form": [
   {
-   "id": "nNl1bo8k15M",
-   "title": "How breaking my 1 year sobriety changed me",
-   "published": "2026-12-06",
-   "views": 4,
-   "likes": 1,
-   "comments": 0
-  },
-  {
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 81,
+   "views": 82,
    "likes": 0,
    "comments": 0
   },
@@ -124,7 +116,7 @@
    "id": "mC5SzxQmVi4",
    "title": "How getting laid off left me searching for a new home",
    "published": "2025-11-26",
-   "views": 93,
+   "views": 95,
    "likes": 3,
    "comments": 1
   },
@@ -150,14 +142,14 @@
    "id": "DgD2mTCwEmY",
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄",
    "published": "2026-12-04",
-   "views": 1199,
+   "views": 1328,
    "likes": 4
   },
   {
    "id": "026G54_xa3g",
    "title": "I Left a 13 Year Corporate Career to Climb a Volcano at 3 AM",
    "published": "2026-12-04",
-   "views": 1268,
+   "views": 1272,
    "likes": 4
   },
   {
@@ -171,7 +163,7 @@
    "id": "OpsGbV4_tvY",
    "title": "Why Men Are Afraid to Approach Women",
    "published": "2026-11-14",
-   "views": 1282,
+   "views": 1285,
    "likes": 7
   },
   {
@@ -562,12 +554,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-07",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-07T02:30:57+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -585,7 +575,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 26,
+      "idle_days": 27,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -601,9 +591,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 26,
+      "idle_days": 27,
       "stuck": true,
-      "stuck_reason": "no update in 26 days",
+      "stuck_reason": "no update in 27 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -617,9 +607,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 26,
+      "idle_days": 27,
       "stuck": true,
-      "stuck_reason": "no update in 26 days",
+      "stuck_reason": "no update in 27 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -639,7 +629,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 26,
+      "idle_days": 27,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -661,9 +651,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 26,
+      "idle_days": 27,
       "stuck": true,
-      "stuck_reason": "no update in 26 days",
+      "stuck_reason": "no update in 27 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -683,9 +673,9 @@
       "next_owner": "Stephan",
       "next_step": ": editing begins this week. Needs a visual map first; Stephan assists with it. 11.10. Editing updated TH. NS: Finalize headshot + SF",
       "last_update": "2026-11-10",
-      "idle_days": 26,
+      "idle_days": 27,
       "stuck": true,
-      "stuck_reason": "no update in 26 days",
+      "stuck_reason": "no update in 27 days",
       "active_this_week": true,
       "next_cut_due": null,
       "publish": "2026-11-28"
@@ -705,9 +695,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 14,
+      "idle_days": 15,
       "stuck": true,
-      "stuck_reason": "no update in 14 days",
+      "stuck_reason": "no update in 15 days",
       "active_this_week": true,
       "next_cut_due": "2026-06-19",
       "publish": "2026-11-14"
