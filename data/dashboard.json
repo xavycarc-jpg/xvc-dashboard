@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T09:51:52+00:00",
- "generated_at_bali": "Tue 08 Dec 2026, 17:51 (Bali)",
+ "generated_at": "2026-12-09T09:42:43+00:00",
+ "generated_at_bali": "Wed 09 Dec 2026, 17:42 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,10 +8,10 @@
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-10",
-   "end": "2026-12-07",
-   "views": 7497,
-   "watch_hours": 23.7,
+   "start": "2026-11-11",
+   "end": "2026-12-08",
+   "views": 6988,
+   "watch_hours": 22.5,
    "avg_view_duration_s": 21,
    "subs_gained": 6,
    "subs_lost": 3
@@ -28,7 +28,7 @@
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 82,
+   "views": 83,
    "likes": 0,
    "comments": 0
   },
@@ -142,7 +142,7 @@
    "id": "DgD2mTCwEmY",
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄",
    "published": "2026-12-04",
-   "views": 1331,
+   "views": 1333,
    "likes": 4
   },
   {
@@ -554,12 +554,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-07",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-09T02:31:07+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -577,7 +575,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 28,
+      "idle_days": 29,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -593,9 +591,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 28,
+      "idle_days": 29,
       "stuck": true,
-      "stuck_reason": "no update in 28 days",
+      "stuck_reason": "no update in 29 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -609,9 +607,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 28,
+      "idle_days": 29,
       "stuck": true,
-      "stuck_reason": "no update in 28 days",
+      "stuck_reason": "no update in 29 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -631,7 +629,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 28,
+      "idle_days": 29,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -653,9 +651,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 28,
+      "idle_days": 29,
       "stuck": true,
-      "stuck_reason": "no update in 28 days",
+      "stuck_reason": "no update in 29 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -672,12 +670,12 @@
       "edit_phase": "",
       "progress": "Not Ready",
       "priority": "Top Priority",
-      "next_owner": "Stephan",
-      "next_step": ": editing begins this week. Needs a visual map first; Stephan assists with it. 11.10. Editing updated TH. NS: Finalize headshot + SF",
-      "last_update": "2026-11-10",
-      "idle_days": 28,
-      "stuck": true,
-      "stuck_reason": "no update in 28 days",
+      "next_owner": "Xavy",
+      "next_step": ": Hook redone in chat in Xavy's words (opening quote kept, social-comparison angle, ~90 words / ~35s); not saved to the page yet. NS: Xavy confirms the hook and it gets saved to the VID13 page as a tentative draft.",
+      "last_update": "2026-12-08",
+      "idle_days": 1,
+      "stuck": false,
+      "stuck_reason": "",
       "active_this_week": true,
       "next_cut_due": null,
       "publish": "2026-11-28"
@@ -697,9 +695,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 16,
+      "idle_days": 17,
       "stuck": true,
-      "stuck_reason": "no update in 16 days",
+      "stuck_reason": "no update in 17 days",
       "active_this_week": true,
       "next_cut_due": "2026-06-19",
       "publish": "2026-11-14"
