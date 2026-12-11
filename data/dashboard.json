@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T13:01:15+00:00",
- "generated_at_bali": "Thu 10 Dec 2026, 21:01 (Bali)",
+ "generated_at": "2026-12-11T13:43:23+00:00",
+ "generated_at_bali": "Fri 11 Dec 2026, 21:43 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,10 +8,10 @@
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-12",
-   "end": "2026-12-09",
-   "views": 6363,
-   "watch_hours": 21.3,
+   "start": "2026-11-13",
+   "end": "2026-12-10",
+   "views": 5633,
+   "watch_hours": 19.1,
    "avg_view_duration_s": 22,
    "subs_gained": 6,
    "subs_lost": 3
@@ -36,7 +36,7 @@
    "id": "CN1nMUHve5M",
    "title": "Stop Being a Nice Guy. Start Being",
    "published": "2026-11-12",
-   "views": 419,
+   "views": 420,
    "likes": 7,
    "comments": 0
   },
@@ -52,7 +52,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 59,
+   "views": 60,
    "likes": 3,
    "comments": 0
   },
@@ -60,7 +60,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 59,
+   "views": 60,
    "likes": 3,
    "comments": 0
   },
@@ -139,10 +139,24 @@
  ],
  "shorts": [
   {
+   "id": "bgzi2Ohiq0s",
+   "title": "3 weeks left in the year. Start tonight.",
+   "published": "2026-12-10",
+   "views": 98,
+   "likes": 2
+  },
+  {
+   "id": "IyeuBLL71Cc",
+   "title": "Work life balance isn't your problem.",
+   "published": "2026-12-10",
+   "views": 205,
+   "likes": 2
+  },
+  {
    "id": "DgD2mTCwEmY",
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄",
    "published": "2026-12-04",
-   "views": 1333,
+   "views": 1334,
    "likes": 4
   },
   {
@@ -163,28 +177,28 @@
    "id": "OpsGbV4_tvY",
    "title": "Why Men Are Afraid to Approach Women",
    "published": "2026-11-14",
-   "views": 1285,
+   "views": 1287,
    "likes": 7
   },
   {
    "id": "2QzjglElURQ",
    "title": "Enjoy your life, and don't force a relationship if you're not financially, emotionally ready.",
    "published": "2026-11-11",
-   "views": 919,
+   "views": 920,
    "likes": 12
   },
   {
    "id": "4ofLCLRSazo",
    "title": "It took me 10 years to realize you can't buy genuine connection with money.",
    "published": "2026-11-11",
-   "views": 30,
+   "views": 33,
    "likes": 2
   },
   {
    "id": "f0AH7Do3cqs",
    "title": "Self respect starts with what you stop tolerating. What's yours?",
    "published": "2026-11-10",
-   "views": 244,
+   "views": 245,
    "likes": 1
   },
   {
@@ -419,18 +433,18 @@
    "likes": 10
   },
   {
-   "id": "n5uzpvXbnak",
-   "title": "You’re Successful. So Why Do You Feel Empty?",
-   "published": "2026-08-24",
-   "views": 443,
-   "likes": 7
+   "id": "vDWpDdW5GBE",
+   "title": "You Look Fine. So Why Do You Feel So Empty?",
+   "published": "2026-08-21",
+   "views": 649,
+   "likes": 5
   },
   {
-   "id": "OXhSGuMb6yw",
-   "title": "Depression Can Look Like Pretending You’re Fine",
-   "published": "2026-08-22",
-   "views": 670,
-   "likes": 9
+   "id": "xTbd-idqZZ0",
+   "title": "Maybe You’re Not Unmotivated #selfimprovement #selfawareness",
+   "published": "2026-08-20",
+   "views": 208,
+   "likes": 4
   },
   {
    "id": "RrWWZP8qpJI",
@@ -554,12 +568,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-07",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-11T02:30:48+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -577,7 +589,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 30,
+      "idle_days": 31,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -593,9 +605,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 30,
+      "idle_days": 31,
       "stuck": true,
-      "stuck_reason": "no update in 30 days",
+      "stuck_reason": "no update in 31 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -609,9 +621,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 30,
+      "idle_days": 31,
       "stuck": true,
-      "stuck_reason": "no update in 30 days",
+      "stuck_reason": "no update in 31 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -631,7 +643,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 30,
+      "idle_days": 31,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -653,9 +665,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 30,
+      "idle_days": 31,
       "stuck": true,
-      "stuck_reason": "no update in 30 days",
+      "stuck_reason": "no update in 31 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -675,7 +687,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 1,
+      "idle_days": 2,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -697,9 +709,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 18,
+      "idle_days": 19,
       "stuck": true,
-      "stuck_reason": "no update in 18 days",
+      "stuck_reason": "no update in 19 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
