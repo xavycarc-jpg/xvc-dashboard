@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T13:43:23+00:00",
- "generated_at_bali": "Fri 11 Dec 2026, 21:43 (Bali)",
+ "generated_at": "2026-12-12T13:42:53+00:00",
+ "generated_at_bali": "Sat 12 Dec 2026, 21:42 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,10 +8,10 @@
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-13",
-   "end": "2026-12-10",
-   "views": 5633,
-   "watch_hours": 19.1,
+   "start": "2026-11-14",
+   "end": "2026-12-11",
+   "views": 5550,
+   "watch_hours": 18.9,
    "avg_view_duration_s": 22,
    "subs_gained": 6,
    "subs_lost": 3
@@ -28,7 +28,7 @@
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 84,
+   "views": 85,
    "likes": 0,
    "comments": 0
   },
@@ -52,7 +52,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 60,
+   "views": 61,
    "likes": 3,
    "comments": 0
   },
@@ -60,7 +60,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 60,
+   "views": 61,
    "likes": 3,
    "comments": 0
   },
@@ -68,7 +68,7 @@
    "id": "Z2J94yH89SY",
    "title": "Why Feeling Safe Is Ruining Your Life",
    "published": "2026-10-12",
-   "views": 48,
+   "views": 49,
    "likes": 4,
    "comments": 2
   },
@@ -76,7 +76,7 @@
    "id": "Z2J94yH89SY",
    "title": "Why Feeling Safe Is Ruining Your Life",
    "published": "2026-10-12",
-   "views": 48,
+   "views": 49,
    "likes": 4,
    "comments": 2
   },
@@ -139,24 +139,38 @@
  ],
  "shorts": [
   {
+   "id": "ZOV0MaTrfv4",
+   "title": "Getting older doesn’t make you mature",
+   "published": "2026-12-11",
+   "views": 357,
+   "likes": 1
+  },
+  {
+   "id": "kJGgnSocWcc",
+   "title": "The biggest mistake you can make in your 20s",
+   "published": "2026-12-11",
+   "views": 318,
+   "likes": 2
+  },
+  {
    "id": "bgzi2Ohiq0s",
    "title": "3 weeks left in the year. Start tonight.",
    "published": "2026-12-10",
-   "views": 98,
+   "views": 114,
    "likes": 2
   },
   {
    "id": "IyeuBLL71Cc",
    "title": "Work life balance isn't your problem.",
    "published": "2026-12-10",
-   "views": 205,
+   "views": 229,
    "likes": 2
   },
   {
    "id": "DgD2mTCwEmY",
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄",
    "published": "2026-12-04",
-   "views": 1334,
+   "views": 1336,
    "likes": 4
   },
   {
@@ -419,18 +433,18 @@
    "likes": 0
   },
   {
-   "id": "s1-Jh_Db1cE",
-   "title": "The Lifestyle Trap No One Warns You About",
-   "published": "2026-08-27",
-   "views": 193,
-   "likes": 2
+   "id": "n5uzpvXbnak",
+   "title": "You’re Successful. So Why Do You Feel Empty?",
+   "published": "2026-08-24",
+   "views": 443,
+   "likes": 7
   },
   {
-   "id": "s-IVuS6xVjs",
-   "title": "Starting Over Doesn’t Mean You Failed",
-   "published": "2026-08-24",
-   "views": 379,
-   "likes": 10
+   "id": "OXhSGuMb6yw",
+   "title": "Depression Can Look Like Pretending You’re Fine",
+   "published": "2026-08-22",
+   "views": 670,
+   "likes": 9
   },
   {
    "id": "vDWpDdW5GBE",
@@ -568,12 +582,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-07",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-12T02:31:00+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -591,7 +603,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 31,
+      "idle_days": 32,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -607,9 +619,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 31,
+      "idle_days": 32,
       "stuck": true,
-      "stuck_reason": "no update in 31 days",
+      "stuck_reason": "no update in 32 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -623,9 +635,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 31,
+      "idle_days": 32,
       "stuck": true,
-      "stuck_reason": "no update in 31 days",
+      "stuck_reason": "no update in 32 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -645,7 +657,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 31,
+      "idle_days": 32,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -667,9 +679,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 31,
+      "idle_days": 32,
       "stuck": true,
-      "stuck_reason": "no update in 31 days",
+      "stuck_reason": "no update in 32 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -689,7 +701,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 2,
+      "idle_days": 3,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -711,9 +723,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 19,
+      "idle_days": 20,
       "stuck": true,
-      "stuck_reason": "no update in 19 days",
+      "stuck_reason": "no update in 20 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
