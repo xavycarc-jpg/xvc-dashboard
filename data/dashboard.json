@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T11:43:40+00:00",
- "generated_at_bali": "Sun 13 Dec 2026, 19:43 (Bali)",
+ "generated_at": "2026-12-14T04:36:01+00:00",
+ "generated_at_bali": "Mon 14 Dec 2026, 12:36 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,19 +8,19 @@
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-15",
-   "end": "2026-12-12",
-   "views": 4686,
-   "watch_hours": 14.9,
-   "avg_view_duration_s": 21,
-   "subs_gained": 4,
+   "start": "2026-11-16",
+   "end": "2026-12-13",
+   "views": 3967,
+   "watch_hours": 10.8,
+   "avg_view_duration_s": 19,
+   "subs_gained": 2,
    "subs_lost": 2
   },
   "top_recent": {
-   "id": "Phy-SQtEb-w",
-   "views": 1475,
-   "watch_hours": 6.4,
-   "title": "I Spent Years Building a Life I Didn't Want"
+   "id": "DgD2mTCwEmY",
+   "views": 1334,
+   "watch_hours": 3.7,
+   "title": "Zero Scooter Experience. Decided to Learn in Bali 😄"
   }
  },
  "long_form": [
@@ -142,56 +142,56 @@
    "id": "ZOV0MaTrfv4",
    "title": "Getting older doesn’t make you mature",
    "published": "2026-12-11",
-   "views": 390,
+   "views": 401,
    "likes": 3
   },
   {
    "id": "kJGgnSocWcc",
    "title": "The biggest mistake you can make in your 20s",
    "published": "2026-12-11",
-   "views": 333,
+   "views": 340,
    "likes": 3
   },
   {
    "id": "bgzi2Ohiq0s",
    "title": "3 weeks left in the year. Start tonight.",
    "published": "2026-12-10",
-   "views": 116,
+   "views": 122,
    "likes": 2
   },
   {
    "id": "IyeuBLL71Cc",
    "title": "Work life balance isn't your problem.",
    "published": "2026-12-10",
-   "views": 239,
+   "views": 240,
    "likes": 2
   },
   {
    "id": "DgD2mTCwEmY",
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄",
    "published": "2026-12-04",
-   "views": 1337,
+   "views": 1340,
    "likes": 4
   },
   {
    "id": "026G54_xa3g",
    "title": "I Left a 13 Year Corporate Career to Climb a Volcano at 3 AM",
    "published": "2026-12-04",
-   "views": 1272,
+   "views": 1273,
    "likes": 4
   },
   {
    "id": "Phy-SQtEb-w",
    "title": "I Spent Years Building a Life I Didn't Want",
    "published": "2026-11-15",
-   "views": 1475,
+   "views": 1476,
    "likes": 36
   },
   {
    "id": "OpsGbV4_tvY",
    "title": "Why Men Are Afraid to Approach Women",
    "published": "2026-11-14",
-   "views": 1287,
+   "views": 1288,
    "likes": 7
   },
   {
@@ -582,12 +582,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-14",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-14T02:30:57+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -605,7 +603,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 33,
+      "idle_days": 34,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -621,9 +619,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 33,
+      "idle_days": 34,
       "stuck": true,
-      "stuck_reason": "no update in 33 days",
+      "stuck_reason": "no update in 34 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -637,9 +635,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 33,
+      "idle_days": 34,
       "stuck": true,
-      "stuck_reason": "no update in 33 days",
+      "stuck_reason": "no update in 34 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -659,7 +657,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 33,
+      "idle_days": 34,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -681,9 +679,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 33,
+      "idle_days": 34,
       "stuck": true,
-      "stuck_reason": "no update in 33 days",
+      "stuck_reason": "no update in 34 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -703,7 +701,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 4,
+      "idle_days": 5,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -725,9 +723,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 21,
+      "idle_days": 22,
       "stuck": true,
-      "stuck_reason": "no update in 21 days",
+      "stuck_reason": "no update in 22 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
