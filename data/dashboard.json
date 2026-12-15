@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T12:29:27+00:00",
- "generated_at_bali": "Mon 14 Dec 2026, 20:29 (Bali)",
+ "generated_at": "2026-12-15T18:21:29+00:00",
+ "generated_at_bali": "Wed 16 Dec 2026, 02:21 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,17 +8,17 @@
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-16",
-   "end": "2026-12-13",
-   "views": 3967,
-   "watch_hours": 10.8,
-   "avg_view_duration_s": 19,
+   "start": "2026-11-17",
+   "end": "2026-12-14",
+   "views": 3889,
+   "watch_hours": 10.1,
+   "avg_view_duration_s": 18,
    "subs_gained": 2,
    "subs_lost": 2
   },
   "top_recent": {
    "id": "DgD2mTCwEmY",
-   "views": 1334,
+   "views": 1337,
    "watch_hours": 3.7,
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄"
   }
@@ -92,7 +92,7 @@
    "id": "SC8SfzHsabo",
    "title": "How bullying can change you [for the better]",
    "published": "2025-12-16",
-   "views": 6519,
+   "views": 6520,
    "likes": 12,
    "comments": 3
   },
@@ -108,7 +108,7 @@
    "id": "QjGV6CK1tJo",
    "title": "Why getting fired forced me out of my home",
    "published": "2025-12-03",
-   "views": 45,
+   "views": 46,
    "likes": 1,
    "comments": 1
   },
@@ -142,14 +142,14 @@
    "id": "ZOV0MaTrfv4",
    "title": "Getting older doesn’t make you mature",
    "published": "2026-12-11",
-   "views": 401,
+   "views": 402,
    "likes": 3
   },
   {
    "id": "kJGgnSocWcc",
    "title": "The biggest mistake you can make in your 20s",
    "published": "2026-12-11",
-   "views": 340,
+   "views": 341,
    "likes": 3
   },
   {
@@ -170,7 +170,7 @@
    "id": "DgD2mTCwEmY",
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄",
    "published": "2026-12-04",
-   "views": 1340,
+   "views": 1341,
    "likes": 4
   },
   {
@@ -582,12 +582,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-14",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-15T03:31:42+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -605,7 +603,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 34,
+      "idle_days": 36,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -621,9 +619,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 34,
+      "idle_days": 36,
       "stuck": true,
-      "stuck_reason": "no update in 34 days",
+      "stuck_reason": "no update in 36 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -637,9 +635,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 34,
+      "idle_days": 36,
       "stuck": true,
-      "stuck_reason": "no update in 34 days",
+      "stuck_reason": "no update in 36 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -659,7 +657,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 34,
+      "idle_days": 36,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -681,9 +679,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 34,
+      "idle_days": 36,
       "stuck": true,
-      "stuck_reason": "no update in 34 days",
+      "stuck_reason": "no update in 36 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -703,7 +701,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 5,
+      "idle_days": 7,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -725,9 +723,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 22,
+      "idle_days": 24,
       "stuck": true,
-      "stuck_reason": "no update in 22 days",
+      "stuck_reason": "no update in 24 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
