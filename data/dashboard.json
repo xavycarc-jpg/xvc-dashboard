@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T18:21:29+00:00",
- "generated_at_bali": "Wed 16 Dec 2026, 02:21 (Bali)",
+ "generated_at": "2026-12-16T11:00:30+00:00",
+ "generated_at_bali": "Wed 16 Dec 2026, 19:00 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
@@ -8,18 +8,18 @@
  "channel": {
   "subscribers": 160,
   "last28": {
-   "start": "2026-11-17",
-   "end": "2026-12-14",
-   "views": 3889,
-   "watch_hours": 10.1,
-   "avg_view_duration_s": 18,
+   "start": "2026-11-18",
+   "end": "2026-12-15",
+   "views": 3892,
+   "watch_hours": 10.0,
+   "avg_view_duration_s": 17,
    "subs_gained": 2,
    "subs_lost": 2
   },
   "top_recent": {
    "id": "DgD2mTCwEmY",
-   "views": 1337,
-   "watch_hours": 3.7,
+   "views": 1341,
+   "watch_hours": 3.8,
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄"
   }
  },
@@ -28,7 +28,7 @@
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 85,
+   "views": 86,
    "likes": 0,
    "comments": 0
   },
@@ -191,7 +191,7 @@
    "id": "OpsGbV4_tvY",
    "title": "Why Men Are Afraid to Approach Women",
    "published": "2026-11-14",
-   "views": 1288,
+   "views": 1289,
    "likes": 7
   },
   {
@@ -338,7 +338,7 @@
    "id": "NplXvhqdr54",
    "title": "Money Problems Can Destroy a Man's Peace",
    "published": "2026-09-07",
-   "views": 1480,
+   "views": 1481,
    "likes": 24
   },
   {
@@ -582,12 +582,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-14",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-16T03:31:35+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -642,7 +640,7 @@
       "stuck_reason": "no update in 36 days",
       "active_this_week": false,
       "next_cut_due": null,
-      "publish": null
+      "publish": "2027-01-01"
      }
     ]
    },
@@ -708,7 +706,7 @@
       "stuck_reason": "",
       "active_this_week": true,
       "next_cut_due": null,
-      "publish": "2026-11-28"
+      "publish": "2027-02-01"
      }
     ]
    },
@@ -767,18 +765,18 @@
    "credits": "5"
   },
   {
-   "title": "The Fitness Spiral ",
-   "invoice": "C. Invoice: 2025",
-   "payment": "Paid",
-   "progress": "100%",
-   "credits": "3"
-  },
-  {
    "title": "Why being yourself is the worst advice for men [LOOKSMAXXING]",
    "invoice": "C. Invoice: 2025",
    "payment": "Paid",
    "progress": "100%",
    "credits": "4"
+  },
+  {
+   "title": "The Fitness Spiral ",
+   "invoice": "C. Invoice: 2025",
+   "payment": "Paid",
+   "progress": "100%",
+   "credits": "3"
   },
   {
    "title": "The Art of Suffering: How stress destroyed my health ",
@@ -865,14 +863,14 @@
    "credits": ""
   },
   {
-   "title": "VID13: The Price of Living for Others [Lombok]",
+   "title": "How being open minded ruins your life ",
    "invoice": "E. Unassigned",
-   "payment": "Paid",
-   "progress": "Not Ready",
+   "payment": "TBD",
+   "progress": "Not started",
    "credits": ""
   },
   {
-   "title": "How being open minded ruins your life ",
+   "title": "VID14: I'm Proud to Be American. Why Is That Controversial Now?",
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "Not started",
@@ -886,6 +884,13 @@
    "credits": ""
   },
   {
+   "title": "VID16: Why immigrants do not belong here or anywhere",
+   "invoice": "E. Unassigned",
+   "payment": "TBD",
+   "progress": "Not started",
+   "credits": ""
+  },
+  {
    "title": "Anti New Years Resolutions",
    "invoice": "E. Unassigned",
    "payment": "TBD",
@@ -893,17 +898,38 @@
    "credits": ""
   },
   {
-   "title": "I Bet Everything on Myself. Here's What Happened.",
-   "invoice": "E. Unassigned",
-   "payment": "TBD",
-   "progress": "Not Ready",
-   "credits": ""
-  },
-  {
    "title": "VID15: I Quit Sugar for 30 days",
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "Not started",
+   "credits": ""
+  },
+  {
+   "title": "This Country was at war for 44 years and liberal activists did not care. ",
+   "invoice": "E. Unassigned",
+   "payment": "TBD",
+   "progress": "Not started",
+   "credits": ""
+  },
+  {
+   "title": "The Psychology of Fuckboys aka Men Who Cheat",
+   "invoice": "E. Unassigned",
+   "payment": "TBD",
+   "progress": "Not started",
+   "credits": ""
+  },
+  {
+   "title": "VID13: The Price of Living for Others [Lombok]",
+   "invoice": "E. Unassigned",
+   "payment": "Paid",
+   "progress": "Not Ready",
+   "credits": ""
+  },
+  {
+   "title": "I Bet Everything on Myself. Here's What Happened.",
+   "invoice": "E. Unassigned",
+   "payment": "TBD",
+   "progress": "Not Ready",
    "credits": ""
   },
   {
@@ -956,13 +982,6 @@
    "credits": ""
   },
   {
-   "title": "VID14: I'm Proud to Be American. Why Is That Controversial Now?",
-   "invoice": "E. Unassigned",
-   "payment": "TBD",
-   "progress": "Not started",
-   "credits": ""
-  },
-  {
    "title": "The Art of Spending: My addiction to validation",
    "invoice": "E. Unassigned",
    "payment": "TBD",
@@ -974,27 +993,6 @@
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "Not Ready",
-   "credits": ""
-  },
-  {
-   "title": "This Country was at war for 44 years and liberal activists did not care. ",
-   "invoice": "E. Unassigned",
-   "payment": "TBD",
-   "progress": "Not started",
-   "credits": ""
-  },
-  {
-   "title": "The Psychology of Fuckboys aka Men Who Cheat",
-   "invoice": "E. Unassigned",
-   "payment": "TBD",
-   "progress": "Not started",
-   "credits": ""
-  },
-  {
-   "title": "Why immigrants do not belong here or anywhere",
-   "invoice": "E. Unassigned",
-   "payment": "TBD",
-   "progress": "Not started",
    "credits": ""
   },
   {
