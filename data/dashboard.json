@@ -582,10 +582,12 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "no_access",
+  "status": "ok",
   "week_of": "2026-12-14",
   "items": [],
-  "note": ""
+  "note": "",
+  "source": "notion-mcp",
+  "synced_at": "2026-12-16T03:31:35+00:00"
  },
  "pipeline": {
   "stuck_days": 14,
