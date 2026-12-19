@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-18T03:57:49+00:00",
- "generated_at_bali": "Fri 18 Dec 2026, 11:57 (Bali)",
+ "generated_at": "2026-12-19T03:53:55+00:00",
+ "generated_at_bali": "Sat 19 Dec 2026, 11:53 (Bali)",
  "rto": {
   "published": 14,
   "goal": 100
  },
  "channel": {
-  "subscribers": 160,
+  "subscribers": 161,
   "last28": {
-   "start": "2026-11-20",
-   "end": "2026-12-17",
+   "start": "2026-11-21",
+   "end": "2026-12-18",
    "views": 3892,
    "watch_hours": 10.0,
    "avg_view_duration_s": 18,
@@ -52,7 +52,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 61,
+   "views": 62,
    "likes": 3,
    "comments": 0
   },
@@ -60,7 +60,7 @@
    "id": "y3q1_0ovpgA",
    "title": "Why chasing validation will ruin your life",
    "published": "2026-10-18",
-   "views": 61,
+   "views": 62,
    "likes": 3,
    "comments": 0
   },
@@ -68,7 +68,7 @@
    "id": "Z2J94yH89SY",
    "title": "Why Feeling Safe Is Ruining Your Life",
    "published": "2026-10-12",
-   "views": 49,
+   "views": 50,
    "likes": 4,
    "comments": 2
   },
@@ -76,7 +76,7 @@
    "id": "Z2J94yH89SY",
    "title": "Why Feeling Safe Is Ruining Your Life",
    "published": "2026-10-12",
-   "views": 49,
+   "views": 50,
    "likes": 4,
    "comments": 2
   },
@@ -92,7 +92,7 @@
    "id": "SC8SfzHsabo",
    "title": "How bullying can change you [for the better]",
    "published": "2025-12-16",
-   "views": 6520,
+   "views": 6521,
    "likes": 12,
    "comments": 3
   },
@@ -116,7 +116,7 @@
    "id": "mC5SzxQmVi4",
    "title": "How getting laid off left me searching for a new home",
    "published": "2025-11-26",
-   "views": 95,
+   "views": 96,
    "likes": 3,
    "comments": 1
   },
@@ -139,17 +139,31 @@
  ],
  "shorts": [
   {
+   "id": "JE8T6tq5nn4",
+   "title": "13 years was enough",
+   "published": "2026-12-18",
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "id": "8951nzFSmTI",
+   "title": "Okay, I get why people hype up Bali villas",
+   "published": "2026-12-18",
+   "views": 38,
+   "likes": 1
+  },
+  {
    "id": "7Xhad2z2swk",
    "title": "Said I’d lock in. Still showing up.",
    "published": "2026-12-17",
-   "views": 1039,
+   "views": 1035,
    "likes": 9
   },
   {
    "id": "fvLInyGL2lU",
    "title": "Got fired, moved to Bali. Best decision.",
    "published": "2026-12-17",
-   "views": 338,
+   "views": 348,
    "likes": 2
   },
   {
@@ -205,8 +219,8 @@
    "id": "OpsGbV4_tvY",
    "title": "Why Men Are Afraid to Approach Women",
    "published": "2026-11-14",
-   "views": 1290,
-   "likes": 7
+   "views": 1295,
+   "likes": 8
   },
   {
    "id": "2QzjglElURQ",
@@ -352,7 +366,7 @@
    "id": "NplXvhqdr54",
    "title": "Money Problems Can Destroy a Man's Peace",
    "published": "2026-09-07",
-   "views": 1481,
+   "views": 1483,
    "likes": 24
   },
   {
@@ -419,18 +433,18 @@
    "likes": 26
   },
   {
-   "id": "WtIRmUf6Zos",
-   "title": "You have to let go of who you are",
-   "published": "2026-08-30",
-   "views": 1165,
-   "likes": 16
+   "id": "LixvZRLwDUA",
+   "title": "Your Next Opponent Is You.",
+   "published": "2026-08-28",
+   "views": 1345,
+   "likes": 12
   },
   {
-   "id": "7e03kCoQsWw",
-   "title": "You Think You Have Time?",
-   "published": "2026-08-29",
-   "views": 1178,
-   "likes": 25
+   "id": "TSJ_B-4SPho",
+   "title": "One Paycheck Can Make You Feel Trapped",
+   "published": "2026-08-27",
+   "views": 118,
+   "likes": 0
   },
   {
    "id": "s1-Jh_Db1cE",
@@ -596,12 +610,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-14",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-19T03:30:56+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -619,7 +631,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 38,
+      "idle_days": 39,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -627,7 +639,7 @@
       "publish": "2026-12-03"
      },
      {
-      "title": "The Fitness Spiral ",
+      "title": "How to Get Fat Guide",
       "pl_state": "Script RW",
       "edit_phase": "Hook Only",
       "progress": "100%",
@@ -635,9 +647,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 38,
+      "idle_days": 39,
       "stuck": true,
-      "stuck_reason": "no update in 38 days",
+      "stuck_reason": "no update in 39 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -651,9 +663,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 38,
+      "idle_days": 39,
       "stuck": true,
-      "stuck_reason": "no update in 38 days",
+      "stuck_reason": "no update in 39 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -673,7 +685,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 38,
+      "idle_days": 39,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -695,9 +707,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 38,
+      "idle_days": 39,
       "stuck": true,
-      "stuck_reason": "no update in 38 days",
+      "stuck_reason": "no update in 39 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -717,7 +729,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 9,
+      "idle_days": 10,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -739,9 +751,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 26,
+      "idle_days": 27,
       "stuck": true,
-      "stuck_reason": "no update in 26 days",
+      "stuck_reason": "no update in 27 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
@@ -749,7 +761,7 @@
     ]
    }
   ],
-  "idea_bank_count": 67
+  "idea_bank_count": 66
  },
  "billing": [
   {
@@ -788,7 +800,7 @@
    "credits": "4"
   },
   {
-   "title": "The Fitness Spiral ",
+   "title": "How to Get Fat Guide",
    "invoice": "C. Invoice: 2025",
    "payment": "Paid",
    "progress": "100%",
@@ -900,7 +912,7 @@
    "credits": ""
   },
   {
-   "title": "VID16: Why immigrants do not belong here or anywhere",
+   "title": "VID16: When you don’t belong in your own home ",
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "Not started",
@@ -978,13 +990,6 @@
   },
   {
    "title": "The Dark Truth of Fitness in Bali",
-   "invoice": "E. Unassigned",
-   "payment": "TBD",
-   "progress": "",
-   "credits": ""
-  },
-  {
-   "title": "What does Home mean when you can’t go? [Loneliness during the Holidays]",
    "invoice": "E. Unassigned",
    "payment": "TBD",
    "progress": "",
