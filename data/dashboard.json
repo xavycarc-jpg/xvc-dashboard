@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-19T03:53:55+00:00",
- "generated_at_bali": "Sat 19 Dec 2026, 11:53 (Bali)",
+ "generated_at": "2026-12-20T03:41:55+00:00",
+ "generated_at_bali": "Sun 20 Dec 2026, 11:41 (Bali)",
  "rto": {
-  "published": 14,
+  "published": 15,
   "goal": 100
  },
  "channel": {
   "subscribers": 161,
   "last28": {
-   "start": "2026-11-21",
-   "end": "2026-12-18",
-   "views": 3892,
-   "watch_hours": 10.0,
+   "start": "2026-11-22",
+   "end": "2026-12-19",
+   "views": 5279,
+   "watch_hours": 11.9,
    "avg_view_duration_s": 18,
    "subs_gained": 2,
    "subs_lost": 1
@@ -24,6 +24,14 @@
   }
  },
  "long_form": [
+  {
+   "id": "-EfPOMzHS5g",
+   "title": "How breaking my 1 year sobriety changed me",
+   "published": "2026-12-19",
+   "views": 12,
+   "likes": 1,
+   "comments": 0
+  },
   {
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
@@ -142,42 +150,42 @@
    "id": "JE8T6tq5nn4",
    "title": "13 years was enough",
    "published": "2026-12-18",
-   "views": 0,
+   "views": 12,
    "likes": 0
   },
   {
    "id": "8951nzFSmTI",
    "title": "Okay, I get why people hype up Bali villas",
    "published": "2026-12-18",
-   "views": 38,
+   "views": 49,
    "likes": 1
   },
   {
    "id": "7Xhad2z2swk",
    "title": "Said I’d lock in. Still showing up.",
    "published": "2026-12-17",
-   "views": 1035,
-   "likes": 9
+   "views": 1245,
+   "likes": 11
   },
   {
    "id": "fvLInyGL2lU",
    "title": "Got fired, moved to Bali. Best decision.",
    "published": "2026-12-17",
-   "views": 348,
+   "views": 362,
    "likes": 2
   },
   {
    "id": "ZOV0MaTrfv4",
    "title": "Getting older doesn’t make you mature",
    "published": "2026-12-11",
-   "views": 402,
+   "views": 403,
    "likes": 3
   },
   {
    "id": "kJGgnSocWcc",
    "title": "The biggest mistake you can make in your 20s",
    "published": "2026-12-11",
-   "views": 342,
+   "views": 343,
    "likes": 3
   },
   {
@@ -219,7 +227,7 @@
    "id": "OpsGbV4_tvY",
    "title": "Why Men Are Afraid to Approach Women",
    "published": "2026-11-14",
-   "views": 1295,
+   "views": 1299,
    "likes": 8
   },
   {
@@ -233,7 +241,7 @@
    "id": "4ofLCLRSazo",
    "title": "It took me 10 years to realize you can't buy genuine connection with money.",
    "published": "2026-11-11",
-   "views": 33,
+   "views": 35,
    "likes": 2
   },
   {
@@ -426,11 +434,11 @@
    "likes": 5
   },
   {
-   "id": "iPDoqJ3NekQ",
-   "title": "Your Mind Is Quietly Becoming Your Life",
-   "published": "2026-08-31",
-   "views": 980,
-   "likes": 26
+   "id": "7e03kCoQsWw",
+   "title": "You Think You Have Time?",
+   "published": "2026-08-29",
+   "views": 1178,
+   "likes": 25
   },
   {
    "id": "LixvZRLwDUA",
@@ -610,12 +618,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-14",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-20T03:31:00+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -633,7 +639,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 39,
+      "idle_days": 40,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -649,9 +655,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 39,
+      "idle_days": 40,
       "stuck": true,
-      "stuck_reason": "no update in 39 days",
+      "stuck_reason": "no update in 40 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -665,9 +671,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 39,
+      "idle_days": 40,
       "stuck": true,
-      "stuck_reason": "no update in 39 days",
+      "stuck_reason": "no update in 40 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -687,7 +693,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 39,
+      "idle_days": 40,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -709,9 +715,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 39,
+      "idle_days": 40,
       "stuck": true,
-      "stuck_reason": "no update in 39 days",
+      "stuck_reason": "no update in 40 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -731,7 +737,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 10,
+      "idle_days": 11,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -753,9 +759,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 27,
+      "idle_days": 28,
       "stuck": true,
-      "stuck_reason": "no update in 27 days",
+      "stuck_reason": "no update in 28 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
