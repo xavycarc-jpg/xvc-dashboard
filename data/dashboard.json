@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T03:41:55+00:00",
- "generated_at_bali": "Sun 20 Dec 2026, 11:41 (Bali)",
+ "generated_at": "2026-12-21T03:59:15+00:00",
+ "generated_at_bali": "Mon 21 Dec 2026, 11:59 (Bali)",
  "rto": {
   "published": 15,
   "goal": 100
@@ -8,12 +8,12 @@
  "channel": {
   "subscribers": 161,
   "last28": {
-   "start": "2026-11-22",
-   "end": "2026-12-19",
-   "views": 5279,
-   "watch_hours": 11.9,
-   "avg_view_duration_s": 18,
-   "subs_gained": 2,
+   "start": "2026-11-23",
+   "end": "2026-12-20",
+   "views": 5545,
+   "watch_hours": 12.2,
+   "avg_view_duration_s": 17,
+   "subs_gained": 3,
    "subs_lost": 1
   },
   "top_recent": {
@@ -28,7 +28,7 @@
    "id": "-EfPOMzHS5g",
    "title": "How breaking my 1 year sobriety changed me",
    "published": "2026-12-19",
-   "views": 12,
+   "views": 16,
    "likes": 1,
    "comments": 0
   },
@@ -150,28 +150,28 @@
    "id": "JE8T6tq5nn4",
    "title": "13 years was enough",
    "published": "2026-12-18",
-   "views": 12,
+   "views": 14,
    "likes": 0
   },
   {
    "id": "8951nzFSmTI",
    "title": "Okay, I get why people hype up Bali villas",
    "published": "2026-12-18",
-   "views": 49,
+   "views": 53,
    "likes": 1
   },
   {
    "id": "7Xhad2z2swk",
    "title": "Said I’d lock in. Still showing up.",
    "published": "2026-12-17",
-   "views": 1245,
+   "views": 1244,
    "likes": 11
   },
   {
    "id": "fvLInyGL2lU",
    "title": "Got fired, moved to Bali. Best decision.",
    "published": "2026-12-17",
-   "views": 362,
+   "views": 365,
    "likes": 2
   },
   {
@@ -311,7 +311,7 @@
    "id": "EYdR0nfPnGs",
    "title": "I Didn't Always Know Where My Life Was Going",
    "published": "2026-09-12",
-   "views": 906,
+   "views": 907,
    "likes": 6
   },
   {
@@ -618,12 +618,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-21",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-21T03:31:08+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -641,7 +639,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 40,
+      "idle_days": 41,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -657,9 +655,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 40,
+      "idle_days": 41,
       "stuck": true,
-      "stuck_reason": "no update in 40 days",
+      "stuck_reason": "no update in 41 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -673,9 +671,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 40,
+      "idle_days": 41,
       "stuck": true,
-      "stuck_reason": "no update in 40 days",
+      "stuck_reason": "no update in 41 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -695,7 +693,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 40,
+      "idle_days": 41,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -717,9 +715,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 40,
+      "idle_days": 41,
       "stuck": true,
-      "stuck_reason": "no update in 40 days",
+      "stuck_reason": "no update in 41 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -739,7 +737,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 11,
+      "idle_days": 12,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -761,9 +759,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 28,
+      "idle_days": 29,
       "stuck": true,
-      "stuck_reason": "no update in 28 days",
+      "stuck_reason": "no update in 29 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
@@ -771,7 +769,7 @@
     ]
    }
   ],
-  "idea_bank_count": 66
+  "idea_bank_count": 67
  },
  "billing": [
   {
