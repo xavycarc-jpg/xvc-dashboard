@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T03:59:15+00:00",
- "generated_at_bali": "Mon 21 Dec 2026, 11:59 (Bali)",
+ "generated_at": "2026-12-22T05:36:42+00:00",
+ "generated_at_bali": "Tue 22 Dec 2026, 13:36 (Bali)",
  "rto": {
   "published": 15,
   "goal": 100
@@ -8,11 +8,11 @@
  "channel": {
   "subscribers": 161,
   "last28": {
-   "start": "2026-11-23",
-   "end": "2026-12-20",
-   "views": 5545,
-   "watch_hours": 12.2,
-   "avg_view_duration_s": 17,
+   "start": "2026-11-24",
+   "end": "2026-12-21",
+   "views": 5588,
+   "watch_hours": 12.6,
+   "avg_view_duration_s": 18,
    "subs_gained": 3,
    "subs_lost": 1
   },
@@ -28,7 +28,7 @@
    "id": "-EfPOMzHS5g",
    "title": "How breaking my 1 year sobriety changed me",
    "published": "2026-12-19",
-   "views": 16,
+   "views": 13,
    "likes": 1,
    "comments": 0
   },
@@ -140,38 +140,52 @@
    "id": "OLFbWxSN9o8",
    "title": "why going to jail was good for me",
    "published": "2025-11-12",
-   "views": 7578,
+   "views": 7579,
    "likes": 15,
    "comments": 5
   }
  ],
  "shorts": [
   {
+   "id": "f2LwibLEL40",
+   "title": "7am in Bali Hits Different",
+   "published": "2026-12-21",
+   "views": 978,
+   "likes": 5
+  },
+  {
+   "id": "JGPcuE_PNNQ",
+   "title": "Day 0: No Sugar, No Caffeine Until 12% Body Fat",
+   "published": "2026-12-21",
+   "views": 411,
+   "likes": 1
+  },
+  {
    "id": "JE8T6tq5nn4",
    "title": "13 years was enough",
    "published": "2026-12-18",
-   "views": 14,
+   "views": 16,
    "likes": 0
   },
   {
    "id": "8951nzFSmTI",
    "title": "Okay, I get why people hype up Bali villas",
    "published": "2026-12-18",
-   "views": 53,
+   "views": 54,
    "likes": 1
   },
   {
    "id": "7Xhad2z2swk",
    "title": "Said I’d lock in. Still showing up.",
    "published": "2026-12-17",
-   "views": 1244,
+   "views": 1245,
    "likes": 11
   },
   {
    "id": "fvLInyGL2lU",
    "title": "Got fired, moved to Bali. Best decision.",
    "published": "2026-12-17",
-   "views": 365,
+   "views": 371,
    "likes": 2
   },
   {
@@ -206,28 +220,28 @@
    "id": "DgD2mTCwEmY",
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄",
    "published": "2026-12-04",
-   "views": 1341,
+   "views": 1342,
    "likes": 4
   },
   {
    "id": "026G54_xa3g",
    "title": "I Left a 13 Year Corporate Career to Climb a Volcano at 3 AM",
    "published": "2026-12-04",
-   "views": 1273,
+   "views": 1275,
    "likes": 4
   },
   {
    "id": "Phy-SQtEb-w",
    "title": "I Spent Years Building a Life I Didn't Want",
    "published": "2026-11-15",
-   "views": 1476,
+   "views": 1477,
    "likes": 36
   },
   {
    "id": "OpsGbV4_tvY",
    "title": "Why Men Are Afraid to Approach Women",
    "published": "2026-11-14",
-   "views": 1299,
+   "views": 1302,
    "likes": 8
   },
   {
@@ -420,18 +434,18 @@
    "likes": 2
   },
   {
-   "id": "zvhu98JugRQ",
-   "title": "If You Feel Tired and Alone Right Now, Hear This",
-   "published": "2026-09-01",
-   "views": 410,
-   "likes": 3
+   "id": "iPDoqJ3NekQ",
+   "title": "Your Mind Is Quietly Becoming Your Life",
+   "published": "2026-08-31",
+   "views": 980,
+   "likes": 26
   },
   {
-   "id": "cYXwBfn-NAI",
-   "title": "Why Life Feels Heavy Even When You Say “I’m Fine”",
-   "published": "2026-09-01",
-   "views": 604,
-   "likes": 5
+   "id": "WtIRmUf6Zos",
+   "title": "You have to let go of who you are",
+   "published": "2026-08-30",
+   "views": 1165,
+   "likes": 16
   },
   {
    "id": "7e03kCoQsWw",
@@ -618,12 +632,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-21",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-22T03:31:12+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -641,7 +653,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 41,
+      "idle_days": 42,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -657,9 +669,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 41,
+      "idle_days": 42,
       "stuck": true,
-      "stuck_reason": "no update in 41 days",
+      "stuck_reason": "no update in 42 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -673,9 +685,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 41,
+      "idle_days": 42,
       "stuck": true,
-      "stuck_reason": "no update in 41 days",
+      "stuck_reason": "no update in 42 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -695,7 +707,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 41,
+      "idle_days": 42,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -717,9 +729,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 41,
+      "idle_days": 42,
       "stuck": true,
-      "stuck_reason": "no update in 41 days",
+      "stuck_reason": "no update in 42 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -739,7 +751,7 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 12,
+      "idle_days": 13,
       "stuck": false,
       "stuck_reason": "",
       "active_this_week": true,
@@ -761,9 +773,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 29,
+      "idle_days": 30,
       "stuck": true,
-      "stuck_reason": "no update in 29 days",
+      "stuck_reason": "no update in 30 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
@@ -771,7 +783,7 @@
     ]
    }
   ],
-  "idea_bank_count": 67
+  "idea_bank_count": 68
  },
  "billing": [
   {
