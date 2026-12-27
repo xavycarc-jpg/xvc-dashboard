@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-26T04:38:40+00:00",
- "generated_at_bali": "Sat 26 Dec 2026, 12:38 (Bali)",
+ "generated_at": "2026-12-27T04:23:06+00:00",
+ "generated_at_bali": "Sun 27 Dec 2026, 12:23 (Bali)",
  "rto": {
-  "published": 15,
+  "published": 16,
   "goal": 100
  },
  "channel": {
   "subscribers": 161,
   "last28": {
-   "start": "2026-11-28",
-   "end": "2026-12-25",
-   "views": 8451,
+   "start": "2026-11-29",
+   "end": "2026-12-26",
+   "views": 8440,
    "watch_hours": 16.8,
    "avg_view_duration_s": 15,
    "subs_gained": 4,
-   "subs_lost": 1
+   "subs_lost": 2
   },
   "top_recent": {
    "id": "DgD2mTCwEmY",
@@ -25,10 +25,18 @@
  },
  "long_form": [
   {
+   "id": "o96SI0r1dOE",
+   "title": "Why Is Everything Political Now",
+   "published": "2026-12-26",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "-EfPOMzHS5g",
    "title": "How breaking my 1 year sobriety changed me",
    "published": "2026-12-19",
-   "views": 18,
+   "views": 22,
    "likes": 2,
    "comments": 1
   },
@@ -150,21 +158,21 @@
    "id": "dBS9JAieXEc",
    "title": "I Left My 13 Year 9 to 5. Why Do I Still Love It?",
    "published": "2026-12-25",
-   "views": 578,
+   "views": 627,
    "likes": 8
   },
   {
    "id": "AAlPsVXsdPI",
    "title": "Why 25 to 35 Is the Hardest Decade",
    "published": "2026-12-22",
-   "views": 10,
+   "views": 12,
    "likes": 0
   },
   {
    "id": "IvpvAyonxho",
    "title": "What Single Guys in Their 30s Spend Money On",
    "published": "2026-12-22",
-   "views": 1235,
+   "views": 1236,
    "likes": 0
   },
   {
@@ -427,11 +435,11 @@
    "likes": 2
   },
   {
-   "id": "7baL_DF2l50",
-   "title": "You Don’t Need More Motivation. You Need This.",
-   "published": "2026-09-04",
-   "views": 408,
-   "likes": 3
+   "id": "_vn9rD5RUoU",
+   "title": "Successful on Paper, Empty in Private",
+   "published": "2026-09-02",
+   "views": 607,
+   "likes": 10
   },
   {
    "id": "bQ8xLs9cLjs",
@@ -653,12 +661,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-21",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-27T03:31:14+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -676,7 +682,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 46,
+      "idle_days": 47,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -692,9 +698,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 46,
+      "idle_days": 47,
       "stuck": true,
-      "stuck_reason": "no update in 46 days",
+      "stuck_reason": "no update in 47 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -708,9 +714,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 46,
+      "idle_days": 47,
       "stuck": true,
-      "stuck_reason": "no update in 46 days",
+      "stuck_reason": "no update in 47 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -730,7 +736,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 46,
+      "idle_days": 47,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -752,9 +758,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 46,
+      "idle_days": 47,
       "stuck": true,
-      "stuck_reason": "no update in 46 days",
+      "stuck_reason": "no update in 47 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -774,9 +780,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 17,
+      "idle_days": 18,
       "stuck": true,
-      "stuck_reason": "no update in 17 days",
+      "stuck_reason": "no update in 18 days",
       "active_this_week": true,
       "next_cut_due": null,
       "publish": "2027-02-01"
@@ -796,9 +802,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 34,
+      "idle_days": 35,
       "stuck": true,
-      "stuck_reason": "no update in 34 days",
+      "stuck_reason": "no update in 35 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
