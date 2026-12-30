@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-29T05:57:26+00:00",
- "generated_at_bali": "Tue 29 Dec 2026, 13:57 (Bali)",
+ "generated_at": "2026-12-30T04:58:30+00:00",
+ "generated_at_bali": "Wed 30 Dec 2026, 12:58 (Bali)",
  "rto": {
   "published": 16,
   "goal": 100
  },
  "channel": {
-  "subscribers": 160,
+  "subscribers": 161,
   "last28": {
-   "start": "2026-12-01",
-   "end": "2026-12-28",
-   "views": 9036,
-   "watch_hours": 19.2,
+   "start": "2026-12-02",
+   "end": "2026-12-29",
+   "views": 9042,
+   "watch_hours": 19.3,
    "avg_view_duration_s": 15,
    "subs_gained": 4,
-   "subs_lost": 2
+   "subs_lost": 3
   },
   "top_recent": {
    "id": "DgD2mTCwEmY",
-   "views": 1342,
+   "views": 1343,
    "watch_hours": 3.8,
    "title": "Zero Scooter Experience. Decided to Learn in Bali 😄"
   }
@@ -28,7 +28,7 @@
    "id": "o96SI0r1dOE",
    "title": "Why Is Everything Political Now",
    "published": "2026-12-26",
-   "views": 59,
+   "views": 67,
    "likes": 0,
    "comments": 0
   },
@@ -36,7 +36,7 @@
    "id": "-EfPOMzHS5g",
    "title": "How breaking my 1 year sobriety changed me",
    "published": "2026-12-19",
-   "views": 26,
+   "views": 30,
    "likes": 2,
    "comments": 1
   },
@@ -155,6 +155,20 @@
  ],
  "shorts": [
   {
+   "id": "cgxb4FpkgjY",
+   "title": "Why Your Friends Change in Group Settings #shorts",
+   "published": "2026-12-29",
+   "views": 30,
+   "likes": 1
+  },
+  {
+   "id": "4iT07tDtVuQ",
+   "title": "Why Saying \"I'm Proud\" Starts a Fight Now",
+   "published": "2026-12-29",
+   "views": 1160,
+   "likes": 16
+  },
+  {
    "id": "dBS9JAieXEc",
    "title": "I Left My 13 Year 9 to 5. Why Do I Still Love It?",
    "published": "2026-12-25",
@@ -165,14 +179,14 @@
    "id": "AAlPsVXsdPI",
    "title": "Why 25 to 35 Is the Hardest Decade",
    "published": "2026-12-22",
-   "views": 12,
+   "views": 14,
    "likes": 0
   },
   {
    "id": "IvpvAyonxho",
    "title": "What Single Guys in Their 30s Spend Money On",
    "published": "2026-12-22",
-   "views": 1238,
+   "views": 1240,
    "likes": 0
   },
   {
@@ -207,7 +221,7 @@
    "id": "7Xhad2z2swk",
    "title": "Said I’d lock in. Still showing up.",
    "published": "2026-12-17",
-   "views": 1246,
+   "views": 1247,
    "likes": 11
   },
   {
@@ -407,20 +421,6 @@
    "likes": 3
   },
   {
-   "id": "KoHTNlSUmbU",
-   "title": "How Long Are You Going to Live on Repeat?",
-   "published": "2026-09-07",
-   "views": 236,
-   "likes": 7
-  },
-  {
-   "id": "NplXvhqdr54",
-   "title": "Money Problems Can Destroy a Man's Peace",
-   "published": "2026-09-07",
-   "views": 1483,
-   "likes": 24
-  },
-  {
    "id": "CWY8RCq72ZM",
    "title": "You Got Everything You Wanted. So Why Are You Still Empty?",
    "published": "2026-09-05",
@@ -433,6 +433,20 @@
    "published": "2026-09-05",
    "views": 980,
    "likes": 2
+  },
+  {
+   "id": "7baL_DF2l50",
+   "title": "You Don’t Need More Motivation. You Need This.",
+   "published": "2026-09-04",
+   "views": 408,
+   "likes": 3
+  },
+  {
+   "id": "pB8TFSIJhlY",
+   "title": "#growthmindset #personaldevelopment",
+   "published": "2026-09-03",
+   "views": 51,
+   "likes": 1
   },
   {
    "id": "_vn9rD5RUoU",
@@ -661,12 +675,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-28",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2026-12-30T03:31:36+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -684,7 +696,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 49,
+      "idle_days": 50,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -700,9 +712,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 49,
+      "idle_days": 50,
       "stuck": true,
-      "stuck_reason": "no update in 49 days",
+      "stuck_reason": "no update in 50 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -716,9 +728,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 49,
+      "idle_days": 50,
       "stuck": true,
-      "stuck_reason": "no update in 49 days",
+      "stuck_reason": "no update in 50 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -738,7 +750,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 49,
+      "idle_days": 50,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -760,9 +772,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 49,
+      "idle_days": 50,
       "stuck": true,
-      "stuck_reason": "no update in 49 days",
+      "stuck_reason": "no update in 50 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -782,9 +794,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 20,
+      "idle_days": 21,
       "stuck": true,
-      "stuck_reason": "no update in 20 days",
+      "stuck_reason": "no update in 21 days",
       "active_this_week": true,
       "next_cut_due": null,
       "publish": "2027-02-01"
@@ -804,9 +816,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 37,
+      "idle_days": 38,
       "stuck": true,
-      "stuck_reason": "no update in 37 days",
+      "stuck_reason": "no update in 38 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
