@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T05:01:46+00:00",
- "generated_at_bali": "Thu 31 Dec 2026, 13:01 (Bali)",
+ "generated_at": "2027-01-01T05:25:30+00:00",
+ "generated_at_bali": "Fri 01 Jan 2027, 13:25 (Bali)",
  "rto": {
   "published": 16,
   "goal": 100
@@ -8,10 +8,10 @@
  "channel": {
   "subscribers": 161,
   "last28": {
-   "start": "2026-12-03",
-   "end": "2026-12-30",
-   "views": 9091,
-   "watch_hours": 19.4,
+   "start": "2026-12-04",
+   "end": "2026-12-31",
+   "views": 10320,
+   "watch_hours": 23.5,
    "avg_view_duration_s": 16,
    "subs_gained": 4,
    "subs_lost": 3
@@ -44,7 +44,7 @@
    "id": "wQv3ytur7w0",
    "title": "Life is NOT Short. I Wasted 30 Days Proving It",
    "published": "2026-11-28",
-   "views": 88,
+   "views": 89,
    "likes": 0,
    "comments": 0
   },
@@ -158,28 +158,28 @@
    "id": "fv9dIcpgULE",
    "title": "Am I Trying to Be Right, or Happy?",
    "published": "2026-12-30",
-   "views": 9,
+   "views": 14,
    "likes": 0
   },
   {
    "id": "beSaOBEDPRI",
    "title": "An Immigrant’s Honest Take on America #shorts",
    "published": "2026-12-30",
-   "views": 55,
+   "views": 76,
    "likes": 1
   },
   {
    "id": "cgxb4FpkgjY",
    "title": "Why Your Friends Change in Group Settings #shorts",
    "published": "2026-12-29",
-   "views": 62,
+   "views": 71,
    "likes": 2
   },
   {
    "id": "4iT07tDtVuQ",
    "title": "Why Saying \"I'm Proud\" Starts a Fight Now",
    "published": "2026-12-29",
-   "views": 1224,
+   "views": 1241,
    "likes": 17
   },
   {
@@ -200,7 +200,7 @@
    "id": "IvpvAyonxho",
    "title": "What Single Guys in Their 30s Spend Money On",
    "published": "2026-12-22",
-   "views": 1244,
+   "views": 1247,
    "likes": 0
   },
   {
@@ -689,12 +689,10 @@
  ],
  "notion_ok": true,
  "priorities": {
-  "status": "ok",
+  "status": "no_access",
   "week_of": "2026-12-28",
   "items": [],
-  "note": "",
-  "source": "notion-mcp",
-  "synced_at": "2027-01-01T03:30:55+00:00"
+  "note": ""
  },
  "pipeline": {
   "stuck_days": 14,
@@ -712,7 +710,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 51,
+      "idle_days": 52,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -728,9 +726,9 @@
       "next_owner": "Xavy",
       "next_step": "XC. Draft",
       "last_update": "2026-11-10",
-      "idle_days": 51,
+      "idle_days": 52,
       "stuck": true,
-      "stuck_reason": "no update in 51 days",
+      "stuck_reason": "no update in 52 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -744,9 +742,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to determine production and publish date. Value driver: LA footage and clay molding hook footage already made. Helps push XVC to lock in and get in shape. \n\nNS: RW script + footage selection",
       "last_update": "2026-11-10",
-      "idle_days": 51,
+      "idle_days": 52,
       "stuck": true,
-      "stuck_reason": "no update in 51 days",
+      "stuck_reason": "no update in 52 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": "2027-01-01"
@@ -766,7 +764,7 @@
       "next_owner": "Xavy",
       "next_step": "Production On Hold (POH)",
       "last_update": "2026-11-10",
-      "idle_days": 51,
+      "idle_days": 52,
       "stuck": true,
       "stuck_reason": "on hold / blocked",
       "active_this_week": false,
@@ -788,9 +786,9 @@
       "next_owner": "Xavy",
       "next_step": "XC to begin script + pre-production",
       "last_update": "2026-11-10",
-      "idle_days": 51,
+      "idle_days": 52,
       "stuck": true,
-      "stuck_reason": "no update in 51 days",
+      "stuck_reason": "no update in 52 days",
       "active_this_week": false,
       "next_cut_due": null,
       "publish": null
@@ -810,9 +808,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan transferred the Lombok talking head to Ady; Ady working on the Lombok hook edit. NS: Xavy confirms the new hook (approved in chat 12.08) so it can be saved to the page.",
       "last_update": "2026-12-09",
-      "idle_days": 22,
+      "idle_days": 23,
       "stuck": true,
-      "stuck_reason": "no update in 22 days",
+      "stuck_reason": "no update in 23 days",
       "active_this_week": true,
       "next_cut_due": null,
       "publish": "2027-02-01"
@@ -832,9 +830,9 @@
       "next_owner": "Both",
       "next_step": ": Stephan doing the final review of the final version today. NS: Xavy OK, then packaging (title, thumbnail, description) and set the upload date.",
       "last_update": "2026-11-22",
-      "idle_days": 39,
+      "idle_days": 40,
       "stuck": true,
-      "stuck_reason": "no update in 39 days",
+      "stuck_reason": "no update in 40 days",
       "active_this_week": true,
       "next_cut_due": "2026-11-09",
       "publish": "2026-11-12"
